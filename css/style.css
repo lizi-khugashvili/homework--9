@@ -1,0 +1,264 @@
+body{
+  font-family: "Kanit", sans-serif;
+}
+
+.container {
+  width: min(100%, 1440px);
+  margin: auto;
+}
+
+/* ------------- header -------------- */
+
+.burger{
+  display: none;
+}
+
+header{
+  background-color: #FA793C;
+  padding: 6px 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.alogo{
+  display: flex;
+  align-items: center;
+  column-gap: 14px;
+}
+
+ul{
+  display: flex;
+  column-gap: 36px;
+}
+
+.headerdiv{
+  display: flex;
+  align-items: center;
+  column-gap: 40px;
+}
+
+span{
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #FFFFFF;
+}
+
+.divli{
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #FFFFFF;
+}
+
+/* ---------- section1 ---------- */
+
+.section1{
+  height: 550px;
+  background-image: url(../images/cover\ \(2\).png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  row-gap: 32px;
+  object-fit: cover;
+}
+
+h1{
+font-weight: 700;
+font-style: Bold;
+font-size: 50px;
+line-height: 58px;
+letter-spacing: 0%;
+text-align: center;
+color: #FFFFFF;
+}
+
+button{
+  padding: 16px 40px;
+  background-color: #FA793C;
+  width: 243;
+height: 72;
+border-radius: 8px;
+border: none;
+font-weight: 400;
+font-style: Regular;
+font-size: 32px;
+line-height: 40px;
+letter-spacing: 0%;
+text-align: center;
+color: #FFFFFF;
+}
+
+/* ---------- section2 ---------- */
+
+.section2{
+  background-color: #000000;
+  padding: 72px 82px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  row-gap: 34px;
+}
+
+h3{
+font-weight: 700;
+font-style: Bold;
+font-size: 30px;
+line-height: 38px;
+letter-spacing: 0%;
+text-align: center;
+color: #FFFFFF;
+}
+
+.div2{
+  display: flex;
+  gap: 20px;
+}
+
+article{
+  /* display: flex;
+  justify-content: space-between; */
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+/* --------- footer ---------- */
+
+footer{
+  background-color: #FA793C;
+  padding: 32px 82px;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.helpul{
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+}
+
+.helpli{
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 26px;
+letter-spacing: 0%;
+color: #FFFFFF;
+}
+
+.socul{
+  display: flex;
+  column-gap: 24px;
+}
+
+address{
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}
+
+.addressa{
+font-weight: 300;
+font-style: Light;
+font-size: 18px;
+line-height: 26px;
+letter-spacing: 0%;
+color: #FFFFFF;
+}
+
+.paddress{
+  display: flex;
+  align-items: center;
+}
+
+@media(max-width: 376px){
+
+header{
+  padding: 6px 14px;
+}
+
+  .burger{
+  display: block;
+}
+
+.divul{
+  display: none;
+}
+
+h1{
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+line-height: 40px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+.a1{
+  width: 170;
+height: 50;
+
+}
+
+button{
+  padding: 11px 34px;
+}
+
+
+
+
+.noneart{
+  display: none;
+}
+
+.section2{
+  padding: 32px 14px;
+}
+
+.helpul{
+  align-items: center;
+  justify-content: center;
+}
+
+.ulli{
+  align-items: center;
+  justify-content: center;
+}
+
+address{
+  flex-direction: row;
+column-gap: 24px;
+
+}
+
+.paddress{
+align-items: center;
+  justify-content: center;
+}
+
+.addressa{
+  display: none;
+}
+
+footer{
+  padding: 24px 108px;
+  flex-direction: column;
+  row-gap: 24px;
+
+}
+
+}
+
+/* იმედია ჩემს კომპიტერშია პრობლემა, იმიტომ რომ ახლიდან დავიწყე და მაინც არ გამოდის რაღაცები:((( */
